@@ -1,0 +1,10 @@
+rootProject.name = 'gameoflife'
+
+// Enable Gradle's configuration cache for better performance
+gradle.settingsEvaluated { settings ->
+    if (settings.gradle.startParameter.isConfigurationCacheRequested()) {
+        settings.gradle.rootProject {
+            ext.configurationCacheProblems = 'warn'
+        }
+    }
+} 
